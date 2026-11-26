@@ -7,302 +7,217 @@
 <meta name="description" content="Your interactive journal for The Obsidian Dragon Sanctuary, a 7-day journey of spiritual protection, grounding and sacred sovereignty with Enid Rosa of Divine Expression.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Mulish:wght@400;600;700&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Mulish:wght@400;600;700&display=swap">
 <style>
-/* Layout: a night-sky temple (navy, violet, gold sparks) holding warm parchment journal pages, one page per day. */
+/* Layout: the Dragon Flame stained-glass temple. Deep violet hero, then cream and sand bands holding ivory journal pages, purple bands for the journey map and the next step. */
 :root {
-  --night: #0B1328;
-  --night-2: #15214A;
-  --indigo: #27235A;
-  --violet: #4B2A7B;
-  --violet-2: #6A3FA6;
-  --amethyst: #A68BDB;
-  --sky: #6F8FCF;
+  --royal: #5A2D82;
+  --plum: #8A3FA0;
+  --violet: #2A1240;
+  --midnight: #1C1424;
   --gold: #D4AF37;
-  --ember: #F0C46A;
-  --glow: #FFE6A8;
-  --parchment: #FBF6EC;
-  --parchment-2: #F3EADB;
-  --ink: #2A1F45;
-  --muted: #5D5478;
-  --rule: rgba(75, 42, 123, .22);
-  --display: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
-  --body: "Mulish", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
-  --script: "Pinyon Script", "Snell Roundhand", "Apple Chancery", cursive;
-  color-scheme: dark;
+  --champagne: #E6C77A;
+  --gold-ink: #8C6D12;
+  --bg: #F5EFE6;
+  --surface: #FBF7F1;
+  --sand: #E6D8C9;
+  --ink: #2E2236;
+  --muted: #5F5068;
+  --line: #DCCDBE;
+  --rule: rgba(90, 45, 130, .2);
+  --teal: #42C5C7;
+  --sapphire: #347CC2;
+  --amethyst: #B18BE6;
+  --on-dark: #F5EFE6;
+  --on-dark-soft: #E9DDEF;
+  --display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --body: "Mulish", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  color-scheme: light;
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 84px; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 76px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
-body {
-  margin: 0;
-  font-family: var(--body);
-  font-size: 17px;
-  line-height: 1.65;
-  color: var(--parchment);
-  background-color: var(--night);
-  background-image:
-    radial-gradient(1.2px 1.2px at 12% 8%, rgba(255,255,255,.75) 50%, transparent 51%),
-    radial-gradient(1px 1px at 78% 4%, rgba(255,255,255,.6) 50%, transparent 51%),
-    radial-gradient(1.4px 1.4px at 44% 14%, rgba(255,230,168,.8) 50%, transparent 51%),
-    radial-gradient(1px 1px at 90% 22%, rgba(255,255,255,.55) 50%, transparent 51%),
-    radial-gradient(1px 1px at 5% 30%, rgba(255,255,255,.5) 50%, transparent 51%),
-    radial-gradient(1.3px 1.3px at 64% 33%, rgba(255,255,255,.55) 50%, transparent 51%),
-    radial-gradient(900px 600px at 70% 0%, rgba(106,63,166,.35), transparent 70%),
-    radial-gradient(800px 700px at 0% 40%, rgba(47,76,140,.35), transparent 70%),
-    linear-gradient(180deg, var(--night) 0%, var(--night-2) 45%, var(--indigo) 100%);
-  background-size: 340px 340px, 420px 420px, 520px 520px, 300px 300px, 380px 380px, 460px 460px, 100% 100%, 100% 100%, 100% 100%;
-  background-attachment: fixed;
-}
-a { color: var(--ember); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 1.0625rem; line-height: 1.7; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.15; text-wrap: balance; margin: 0; }
+p { margin: 0 0 12px; }
+a { color: var(--royal); }
+.wrap { max-width: 60rem; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.narrow { max-width: 44rem; margin: 0 auto; }
 svg.icon { width: 1em; height: 1em; fill: currentColor; flex: none; }
-svg:not(.hero-art) { fill: currentColor; }
-.wrap { max-width: 880px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-ink); }
+.band { padding-block: clamp(2.75rem, 7vw, 4.5rem); }
+.band.sand { background: var(--sand); }
+.band.purple { background: radial-gradient(60rem 30rem at 50% 115%, rgba(212,175,55,.25), transparent 60%), linear-gradient(170deg, var(--violet), var(--royal)); color: var(--on-dark); }
+.band.purple h2 { color: #FBF3E4; }
+.band.purple .eyebrow { color: var(--champagne); }
+.head { text-align: center; display: flex; flex-direction: column; align-items: center; gap: .55rem; margin-bottom: 1.8rem; }
+.head h2 { font-size: clamp(2rem, 5vw, 2.7rem); color: var(--royal); }
+.head .tag { font-family: var(--display); font-style: italic; font-size: 1.3rem; color: var(--muted); }
+.band.purple .head .tag { color: var(--on-dark-soft); }
+.lead { max-width: 40rem; margin: 0 auto 1.6rem; text-align: center; }
+.divider { display: block; width: min(22rem, 80%); height: auto; margin: 1.4rem auto; }
+.emblem { display: block; width: min(15rem, 62vw); height: auto; margin: 0 auto 1rem; filter: drop-shadow(0 10px 24px rgba(42,18,64,.28)); }
+.emblem.lg { width: min(19rem, 72vw); filter: drop-shadow(0 0 40px rgba(230,199,122,.35)); }
+.emblem-slot { display: none; }
 
-/* ---------- toolbar ---------- */
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: rgba(11,19,40,.92); }
-.toolbar {
-  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
-  background: rgba(11,19,40,.88);
-  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(212,175,55,.35);
-}
-.toolbar .wrap { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-block: 10px; }
-.toolbar .brand { font-family: var(--display); font-size: 1.15rem; font-weight: 600; color: var(--glow); letter-spacing: .02em; display: flex; align-items: center; gap: 8px; margin-right: auto; }
-.toolbar .brand svg { color: var(--gold); width: 22px; height: 22px; }
-.status { font-size: .8rem; color: var(--amethyst); min-width: 0; }
-.toolbar .wrap { flex-wrap: nowrap; gap: 10px; }
+/* toolbar */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--violet); }
+.toolbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgba(42,18,64,.96); border-bottom: 1px solid rgba(230,199,122,.45); }
+.toolbar .wrap { display: flex; align-items: center; gap: 10px; padding-block: 10px; }
+.toolbar .brand { font-family: var(--display); font-size: 1.15rem; font-weight: 600; color: var(--champagne); margin-right: auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.status { font-size: .8rem; color: var(--on-dark-soft); }
+.status.warn { color: var(--champagne); }
+.btn { font: 700 .9rem/1 var(--body); border-radius: 999px; padding: 11px 18px; cursor: pointer; border: 1px solid transparent; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+.btn svg { width: 16px; height: 16px; }
+.btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(90,45,130,.25); }
+.btn.gold { background: var(--gold); color: var(--violet); }
+.btn.royal { background: var(--royal); color: var(--on-dark); }
+.btn.ghost-dark { background: transparent; color: var(--champagne); border-color: var(--champagne); }
+.btn.ghost { background: transparent; color: var(--royal); border-color: var(--royal); }
+.btn:focus-visible, .chip:focus-visible, textarea:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .btn .short { display: none; }
 @media (max-width: 860px) { .toolbar .status { display: none; } }
-@media (max-width: 600px) {
-  .toolbar .brand span { display: none; }
-  .toolbar .btn { padding: 9px 12px; font-size: .8rem; }
-  .btn .long { display: none; } .btn .short { display: inline; }
-}
-.status.warn { color: var(--ember); }
-.btn {
-  font: 700 .85rem/1 var(--body); letter-spacing: .03em;
-  border-radius: 999px; padding: 10px 16px; cursor: pointer;
-  border: 1px solid var(--gold); display: inline-flex; align-items: center; gap: 8px;
-  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
-}
-.btn svg { width: 16px; height: 16px; }
-.btn-gold { background: linear-gradient(180deg, var(--ember), var(--gold)); color: var(--night); box-shadow: 0 0 18px rgba(240,196,106,.35); }
-.btn-gold:hover { transform: translateY(-1px); box-shadow: 0 0 26px rgba(240,196,106,.55); }
-.btn-ghost { background: transparent; color: var(--glow); }
-.btn-ghost:hover { background: rgba(212,175,55,.12); }
-.btn:focus-visible, .chip:focus-visible, textarea:focus-visible, input:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+@media (max-width: 600px) { .toolbar .brand { font-size: 1rem; } .toolbar .btn { padding: 9px 12px; font-size: .8rem; } .btn .long { display: none; } .btn .short { display: inline; } }
 
-/* ---------- hero ---------- */
-.hero { text-align: center; padding-block: 44px 28px; position: relative; }
-.hero-art { width: min(420px, 100%); height: auto; display: block; margin: 0 auto 4px; }
-.eyebrow { font-size: .78rem; letter-spacing: .32em; text-transform: uppercase; color: var(--ember); font-weight: 700; }
-.hero h1 { font-family: var(--display); font-weight: 600; font-size: clamp(2.5rem, 8vw, 4.4rem); line-height: 1.02; margin: 10px 0 8px; color: var(--glow); text-wrap: balance; text-shadow: 0 0 30px rgba(240,196,106,.35); }
-.hero h1 em { display: block; font-style: italic; font-weight: 500; font-size: .5em; color: var(--amethyst); letter-spacing: .04em; margin-bottom: 4px; }
-.hero .sub { font-family: var(--display); font-style: italic; font-size: clamp(1.15rem, 3.2vw, 1.4rem); color: #D9D2F0; margin: 0 auto; max-width: 34em; text-wrap: balance; }
-.moons { display: flex; justify-content: center; align-items: center; gap: 10px; margin: 18px auto; color: var(--gold); }
-.moons svg { width: 16px; height: 16px; }
-.moons .full { width: 20px; height: 20px; filter: drop-shadow(0 0 6px rgba(240,196,106,.7)); }
-.moons::before, .moons::after { content: ""; height: 1px; width: min(120px, 18vw); background: linear-gradient(90deg, transparent, var(--gold)); }
-.moons::after { transform: scaleX(-1); }
-.belongs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 560px; margin: 22px auto 0; text-align: left; }
-.belongs label { display: block; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ember); font-weight: 700; margin-bottom: 4px; }
-.belongs input {
-  width: 100%; font: 500 1.2rem var(--display); color: var(--glow);
-  background: transparent; border: 0; border-bottom: 1px solid rgba(212,175,55,.6); padding: 4px 2px;
-}
-.belongs input::placeholder { color: rgba(217,210,240,.45); font-style: italic; }
+/* hero */
+.hero { margin-top: 0; padding-block: 2.5rem 3.25rem; text-align: center; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 4.2rem); color: #FBF3E4; margin: .4rem 0 .5rem; }
+.hero h1 em { color: var(--champagne); font-weight: 500; }
+.hero .sub { max-width: 36rem; margin: 0 auto; font-size: 1.15rem; color: var(--on-dark-soft); }
+.belongs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 34rem; margin: 2rem auto 0; text-align: left; }
+.belongs > div { min-width: 0; }
+.belongs label { display: block; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--champagne); font-weight: 700; margin-bottom: 4px; }
+.belongs input { width: 100%; font: 500 1.25rem var(--display); color: #FBF3E4; background: transparent; border: 0; border-bottom: 1px solid rgba(230,199,122,.7); padding: 4px 2px; }
+.belongs input::placeholder { color: rgba(233,221,239,.55); font-style: italic; }
 @media (max-width: 520px) { .belongs { grid-template-columns: 1fr; } }
 
-/* ---------- parchment pages ---------- */
-.page {
-  background: radial-gradient(120% 80% at 50% 0%, var(--parchment) 55%, var(--parchment-2) 100%);
-  color: var(--ink);
-  border-radius: 18px;
-  border: 1px solid var(--gold);
-  box-shadow: 0 0 0 5px rgba(212,175,55,.12), 0 24px 60px rgba(0,0,0,.45), 0 0 50px rgba(106,63,166,.25);
-  padding: clamp(22px, 5vw, 48px);
-  margin-block: 28px;
-  position: relative;
-}
-.page::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(212,175,55,.45); border-radius: 12px; pointer-events: none; }
-.page > * { position: relative; }
-.page h2 { font-family: var(--display); font-weight: 600; font-size: clamp(1.9rem, 5vw, 2.6rem); line-height: 1.1; color: var(--violet); margin: 0 0 6px; text-align: center; text-wrap: balance; }
-.page .tag { font-family: var(--script); font-size: clamp(1.4rem, 4vw, 1.8rem); color: var(--violet-2); text-align: center; margin: 0 0 14px; line-height: 1.2; }
-.page .lead { text-align: center; max-width: 36em; margin: 0 auto 22px; color: var(--ink); }
-.page p { margin: 0 0 12px; }
-
-.banner {
-  display: inline-flex; align-items: center; gap: 10px;
-  background: linear-gradient(90deg, var(--violet), var(--violet-2));
-  color: var(--glow); font-family: var(--display); font-style: italic; font-weight: 600; font-size: 1.3rem;
-  padding: 6px 22px 6px 8px; border-radius: 999px; border: 1px solid var(--gold);
-  box-shadow: 0 4px 14px rgba(75,42,123,.25); margin-bottom: 14px;
-}
-.banner .medal { width: 34px; height: 34px; border-radius: 50%; background: var(--night-2); border: 1px solid var(--gold); display: grid; place-items: center; color: var(--ember); }
-.banner .medal svg { width: 20px; height: 20px; }
-.banner.plain { padding: 8px 22px; }
-
-.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-.grid2 > * { min-width: 0; }
-@media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } }
-.panel { background: rgba(255,255,255,.55); border: 1px solid rgba(212,175,55,.7); border-radius: 14px; padding: 18px 18px 16px; }
+/* surfaces */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: clamp(1.2rem, 3vw, 1.8rem); min-width: 0; }
+.card.gold { border-color: var(--gold); }
+.card h3 { color: var(--royal); font-size: 1.5rem; margin-bottom: .6rem; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.grid2 > *, .grid3 > * { min-width: 0; }
+@media (max-width: 760px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+.section { margin-top: 1.25rem; }
+.note { font-size: .9rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: .7rem; margin-top: .8rem; }
+.card ul.plain { padding-left: 1.1em; margin: .3rem 0 0; font-size: .95rem; }
+.card ul.plain li { margin-bottom: .3rem; }
+.card .btn { margin-top: .6rem; }
 
 /* checklist */
 .checks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .checks label { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; cursor: pointer; }
-.checks input { appearance: none; -webkit-appearance: none; width: 22px; height: 22px; margin: 2px 0 0; border: 1.5px solid var(--violet); border-radius: 6px; background: #fff; display: grid; place-items: center; cursor: pointer; }
-.checks input::after { content: ""; width: 11px; height: 6px; border-left: 2.5px solid var(--night); border-bottom: 2.5px solid var(--night); transform: rotate(-45deg) translate(1px, -1px); opacity: 0; }
-.checks input:checked { background: linear-gradient(180deg, var(--ember), var(--gold)); border-color: var(--gold); }
+.checks input { appearance: none; -webkit-appearance: none; width: 22px; height: 22px; margin: 3px 0 0; border: 1.5px solid var(--royal); border-radius: 5px; background: #fff; display: grid; place-items: center; cursor: pointer; }
+.checks input::after { content: ""; width: 11px; height: 6px; border-left: 2.5px solid var(--violet); border-bottom: 2.5px solid var(--violet); transform: rotate(-45deg) translate(1px, -1px); opacity: 0; }
+.checks input:checked { background: var(--gold); border-color: var(--gold); }
 .checks input:checked::after { opacity: 1; }
 .checks input:checked + span { color: var(--muted); }
 
-/* writing lines */
-.q { font-weight: 700; color: var(--violet); margin: 0 0 6px; font-size: .98rem; }
-.q + .write, .write + .q { margin-top: 0; }
-.field { margin-bottom: 16px; }
+/* writing */
+.q { font-family: var(--display); font-style: italic; font-size: 1.3rem; line-height: 1.35; color: var(--royal); margin: 0 0 4px; }
+.field { margin-bottom: 1rem; }
 .field:last-child { margin-bottom: 0; }
 textarea.write {
-  --lh: 32px;
-  display: block; width: 100%; min-height: calc(var(--lh) * 3 + 6px);
-  resize: vertical; overflow: hidden;
-  font: 500 1.18rem/var(--lh) var(--display); color: var(--ink);
-  border: 0; border-radius: 6px; padding: 0 8px 6px;
-  background-color: transparent;
-  background-image: linear-gradient(transparent calc(var(--lh) - 1px), var(--rule) calc(var(--lh) - 1px));
-  background-size: 100% var(--lh);
-  background-attachment: local;
+  --lh: 32px; display: block; width: 100%; min-height: calc(var(--lh) * 3 + 6px); resize: vertical; overflow: hidden;
+  font: 500 1.18rem/var(--lh) var(--display); color: var(--ink); border: 0; border-radius: 4px; padding: 0 8px 6px;
+  background-color: transparent; background-image: linear-gradient(transparent calc(var(--lh) - 1px), var(--rule) calc(var(--lh) - 1px));
+  background-size: 100% var(--lh); background-attachment: local;
 }
 textarea.write.tall { min-height: calc(var(--lh) * 5 + 6px); }
-textarea.write:focus { background-color: rgba(255,230,168,.25); }
-textarea.write::placeholder { color: rgba(93,84,120,.55); font-style: italic; }
+textarea.write:focus { background-color: rgba(230,199,122,.16); }
+.hint { font-size: .92rem; color: var(--muted); margin: 0 0 6px; }
 .print-copy { display: none; }
 
 /* ritual steps */
 .steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: 12px; }
-.steps li { counter-increment: s; display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; }
-.steps li::before {
-  content: counter(s); width: 32px; height: 32px; border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, var(--violet-2), var(--violet)); color: var(--glow);
-  border: 1px solid var(--gold); display: grid; place-items: center;
-  font: 700 1.05rem/1 var(--display); font-variant-numeric: lining-nums;
-}
+.steps li { counter-increment: s; display: grid; grid-template-columns: 32px 1fr; gap: 12px; align-items: start; }
+.steps li::before { content: counter(s); width: 30px; height: 30px; border-radius: 50%; background: var(--royal); color: var(--on-dark); border: 1px solid var(--gold); display: grid; place-items: center; font: 700 1rem/1 var(--body); }
 
 /* affirmation */
-.decree { text-align: center; background: rgba(255,255,255,.6); border: 1px solid var(--gold); border-radius: 120px 120px 14px 14px; padding: 26px 22px 22px; }
-.decree h3, .writebox h3 { font-family: var(--display); font-style: italic; font-weight: 600; color: var(--violet); font-size: 1.55rem; margin: 0; line-height: 1.15; }
-.decree .lotus, .writebox .lotus { color: var(--gold); width: 34px; height: 22px; margin: 6px auto 10px; display: block; }
-.decree p { font-family: var(--display); font-style: italic; font-size: 1.22rem; line-height: 1.5; color: var(--violet); margin: 0; }
-.writebox { background: rgba(255,255,255,.6); border: 1px solid var(--gold); border-radius: 120px 120px 14px 14px; padding: 26px 20px 18px; text-align: center; position: relative; }
-.writebox .hint { font-size: .88rem; color: var(--muted); margin: -4px 0 8px; }
-.writebox .quill { position: absolute; right: 10px; bottom: 12px; width: 38px; height: 80px; color: var(--violet-2); opacity: .55; pointer-events: none; }
+.decree { text-align: center; background: var(--surface); border: 1px solid var(--gold); border-radius: 999px 999px 6px 6px; padding: 2.4rem 1.4rem 1.6rem; }
+.decree h3 { font-style: italic; color: var(--royal); font-size: 1.55rem; }
+.decree .divider { width: 10rem; margin: .7rem auto 1rem; }
+.decree p { font-family: var(--display); font-style: italic; font-size: 1.25rem; line-height: 1.5; color: var(--royal); margin: 0; }
+.writebox { background: var(--surface); border: 1px solid var(--gold); border-radius: 999px 999px 6px 6px; padding: 2.4rem 1.2rem 1.2rem; text-align: center; }
+.writebox h3 { font-style: italic; color: var(--royal); font-size: 1.55rem; }
+.writebox .divider { width: 10rem; margin: .7rem auto .8rem; }
 .writebox textarea { text-align: left; }
 
-.dayhead { text-align: center; margin-bottom: 18px; }
-.daybadge { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-style: italic; font-weight: 600; font-size: 1.5rem; color: var(--glow); background: linear-gradient(90deg, var(--violet), var(--violet-2)); padding: 4px 26px; border-radius: 10px; border: 1px solid var(--gold); clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0 50%); }
-.dayicon { width: 74px; height: 74px; margin: 0 auto 10px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, var(--violet-2), var(--night-2)); border: 2px solid var(--gold); display: grid; place-items: center; color: var(--ember); box-shadow: 0 0 22px rgba(240,196,106,.35); }
-.dayicon svg { width: 40px; height: 40px; }
-.day-meta { display: flex; justify-content: center; align-items: center; gap: 10px; margin: 8px 0 4px; font-size: .85rem; color: var(--muted); }
-.day-meta input { font: 500 1rem var(--display); color: var(--ink); border: 0; border-bottom: 1px solid var(--rule); background: transparent; padding: 2px 4px; width: 11em; }
-.section { margin-top: 26px; }
-.done-note { display: none; text-align: center; font-family: var(--display); font-style: italic; color: var(--violet-2); font-size: 1.15rem; margin-top: 22px; }
+/* day pages */
+.dayhead { text-align: center; display: flex; flex-direction: column; align-items: center; gap: .45rem; margin-bottom: 1.6rem; }
+.daychip { font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-ink); border: 1px solid var(--gold); border-radius: 999px; padding: .2rem .9rem; }
+.dayhead h2 { font-size: clamp(2.1rem, 5.5vw, 2.9rem); color: var(--royal); }
+.dayhead .tag { font-family: var(--display); font-style: italic; font-size: 1.3rem; color: var(--muted); }
+.day-meta { display: flex; align-items: center; gap: 10px; font-size: .85rem; color: var(--muted); }
+.day-meta input { font: 500 1.05rem var(--display); color: var(--ink); border: 0; border-bottom: 1px solid var(--line); background: transparent; padding: 2px 4px; width: 11em; }
+.done-note { display: none; text-align: center; font-family: var(--display); font-style: italic; color: var(--royal); font-size: 1.25rem; margin-top: 1.2rem; }
 .day.complete .done-note { display: block; }
 
 /* journey map */
-.map { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.chip { display: grid; grid-template-columns: 56px 44px 1fr 26px; gap: 12px; align-items: center; text-decoration: none; color: var(--ink); background: rgba(255,255,255,.6); border: 1px solid rgba(212,175,55,.75); border-radius: 14px; padding: 8px 14px 8px 8px; transition: transform .15s ease, box-shadow .15s ease; }
-.chip:hover { transform: translateX(3px); box-shadow: 0 4px 16px rgba(75,42,123,.18); }
-.chip .num { background: linear-gradient(180deg, var(--violet-2), var(--violet)); color: var(--glow); border-radius: 10px; text-align: center; font: 600 .7rem/1.1 var(--body); letter-spacing: .14em; padding: 6px 0; text-transform: uppercase; }
-.chip .num b { display: block; font: 600 1.5rem/1 var(--display); font-variant-numeric: lining-nums; letter-spacing: 0; }
-.chip .ic { width: 44px; height: 44px; border-radius: 50%; background: var(--night-2); border: 1px solid var(--gold); display: grid; place-items: center; color: var(--ember); }
-.chip .ic svg { width: 24px; height: 24px; }
+.map { list-style: none; padding: 0; margin: 0 auto; display: grid; gap: .7rem; max-width: 44rem; }
+.chip { display: grid; grid-template-columns: 52px 1fr 26px; gap: 14px; align-items: center; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid rgba(230,199,122,.8); border-radius: 6px; padding: .7rem 1rem .7rem .7rem; transition: transform .15s ease; }
+.chip:hover { transform: translateX(3px); }
+.chip .num { width: 52px; height: 52px; border-radius: 50%; background: var(--royal); color: var(--on-dark); border: 1px solid var(--gold); display: grid; place-items: center; text-align: center; font: 700 .62rem/1.05 var(--body); letter-spacing: .12em; text-transform: uppercase; }
+.chip .num b { display: block; font: 600 1.45rem/1 var(--display); letter-spacing: 0; font-variant-numeric: lining-nums; }
 .chip .t { min-width: 0; }
-.chip .t strong { display: block; font-family: var(--display); font-size: 1.3rem; color: var(--violet); line-height: 1.15; }
-.chip .t span { font-size: .88rem; color: var(--muted); }
-.chip .state { width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid rgba(75,42,123,.35); display: grid; place-items: center; color: transparent; }
+.chip .t strong { display: block; font-family: var(--display); font-size: 1.35rem; color: var(--royal); line-height: 1.15; }
+.chip .t span { font-size: .9rem; color: var(--muted); }
+.chip .state { width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; color: transparent; }
 .chip .state svg { width: 14px; height: 14px; }
-.chip.done .state { background: linear-gradient(180deg, var(--ember), var(--gold)); border-color: var(--gold); color: var(--night); }
+.chip.done .state { background: var(--gold); border-color: var(--gold); color: var(--violet); }
 .chip.partial .state { border-color: var(--gold); background: conic-gradient(var(--gold) var(--pct, 0%), transparent 0); }
-@media (max-width: 520px) { .chip { grid-template-columns: 50px 1fr 24px; } .chip .ic { display: none; } }
 
-/* save guide */
-.save-intro { text-align: center; max-width: 34em; margin: 0 auto 22px; }
-.ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.ways > * { min-width: 0; }
-@media (max-width: 760px) { .ways { grid-template-columns: 1fr; } }
-.way h3 { font-family: var(--display); font-size: 1.35rem; color: var(--violet); margin: 6px 0 6px; line-height: 1.15; }
-.way .wic { width: 44px; height: 44px; border-radius: 50%; background: var(--night-2); border: 1px solid var(--gold); display: grid; place-items: center; color: var(--ember); }
-.way .wic svg { width: 22px; height: 22px; }
-.way p, .way li { font-size: .93rem; }
-.way ul { padding-left: 1.1em; margin: 6px 0 0; }
-.way li { margin-bottom: 4px; }
-.way .note { font-size: .84rem; color: var(--muted); border-top: 1px dashed var(--rule); padding-top: 8px; margin-top: 10px; }
-.way .btn { margin-top: 6px; }
-
-.signoff { font-family: var(--script); font-size: 2.3rem; color: var(--violet); line-height: 1; margin: 8px 0 0; }
-.signoff-sub { font-size: .72rem; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); }
-.quote { text-align: center; font-family: var(--display); font-style: italic; font-size: 1.3rem; color: var(--violet); border-top: 1px solid var(--gold); border-bottom: 1px solid var(--gold); padding: 12px 8px; margin: 18px 0; }
-.helped { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
-.helped li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; }
-.helped svg { width: 18px; height: 18px; color: var(--gold); margin-top: 4px; }
-
-.reset-zone { text-align: center; margin: 10px 0 40px; color: #CFC6EA; font-size: .88rem; }
-.reset-zone .btn { font-size: .78rem; padding: 8px 14px; }
-.confirm { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 10px; align-items: center; margin-top: 10px; background: rgba(11,19,40,.7); border: 1px solid var(--ember); border-radius: 14px; padding: 12px 16px; }
-footer { text-align: center; padding-block: 10px 50px; color: #BDB3DD; font-size: .85rem; }
-footer .fdragon { display: block; margin: 0 auto 8px; }
-
-.sparkle { position: absolute; color: var(--ember); opacity: .85; animation: twinkle 4s ease-in-out infinite; }
-@keyframes twinkle { 0%,100% { opacity: .35; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.05); } }
-
-.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--night-2); color: var(--glow); border: 1px solid var(--gold); border-radius: 999px; padding: 10px 18px; font-size: .9rem; z-index: 40; box-shadow: 0 8px 30px rgba(0,0,0,.4); max-width: calc(100% - 32px); text-align: center; }
-
-/* ---------- workbook artwork ---------- */
-.divider { display: block; width: 150px; max-width: 60%; height: auto; margin: 10px auto 14px; }
-.cover { display: block; width: min(400px, 88%); height: auto; margin: 0 auto 22px; border-radius: 14px; border: 1px solid var(--gold); box-shadow: 0 0 0 5px rgba(212,175,55,.14), 0 0 60px rgba(240,196,106,.28), 0 24px 60px rgba(0,0,0,.5); }
-.window { display: block; width: 100%; height: auto; border-radius: 999px 999px 14px 14px; border: 2px solid var(--gold); box-shadow: 0 8px 26px rgba(75,42,123,.28); background: var(--violet); }
-.dayhead.art { display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr) minmax(0, 170px); gap: 18px; align-items: center; }
-.dayhead.art .mid { min-width: 0; }
-@media (max-width: 640px) {
-  .dayhead.art { grid-template-columns: 1fr 1fr; gap: 12px; }
-  .dayhead.art .mid { grid-column: 1 / -1; grid-row: 2; }
-  .dayhead.art .window { max-width: 150px; margin: 0 auto; }
-}
-.strip { display: block; width: 100%; height: auto; margin-top: 26px; border-radius: 12px; border: 1px solid rgba(212,175,55,.7); }
-.portrait-wrap { float: left; width: 210px; margin: 4px 26px 12px 0; }
-.portrait-wrap img { display: block; width: 100%; height: auto; border-radius: 999px 999px 14px 14px; border: 2px solid var(--gold); box-shadow: 0 10px 30px rgba(75,42,123,.3); }
-@media (max-width: 600px) { .portrait-wrap { float: none; width: min(240px, 80%); margin: 0 auto 18px; } }
+/* welcome */
 .letter::after { content: ""; display: block; clear: both; }
-.cauldron { display: block; width: 150px; height: auto; margin: 16px auto 0; border-radius: 999px 999px 12px 12px; border: 1px solid var(--gold); }
-.chip .ic { overflow: hidden; }
-.chip .ic img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-.blessing-row { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr) minmax(0, 150px); gap: 12px; align-items: end; }
-.blessing-row > img { width: 100%; height: auto; mix-blend-mode: multiply; }
-@media (max-width: 720px) { .blessing-row { grid-template-columns: 1fr 1fr; } .blessing-row .decree { grid-column: 1 / -1; grid-row: 1; } }
-.closing-top { display: block; width: min(190px, 55%); margin: 0 auto 14px; }
-footer .fdragon { width: 150px; height: auto; border-radius: 10px; opacity: .9; }
+.portrait { float: left; width: 13rem; margin: .3rem 1.8rem 1rem 0; padding: 6px; border: 1px solid var(--gold); border-radius: 999px 999px 6px 6px; background: var(--surface); }
+.portrait img { display: block; width: 100%; height: auto; border-radius: 999px 999px 4px 4px; }
+@media (max-width: 600px) { .portrait { float: none; width: min(15rem, 80%); margin: 0 auto 1.4rem; } }
+.salute { font-family: var(--display); font-style: italic; font-size: 1.9rem; color: var(--royal); margin-bottom: .5rem; }
+.quote { text-align: center; font-family: var(--display); font-style: italic; font-size: 1.35rem; line-height: 1.45; color: var(--royal); border-top: 1px solid var(--gold); border-bottom: 1px solid var(--gold); padding: .8rem .5rem; margin: 1.2rem 0; }
+.sign { font-family: var(--display); font-style: italic; font-size: 2rem; color: var(--royal); line-height: 1.1; margin: .4rem 0 0; }
+.sign-sub { font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
 
-/* ---------- print ---------- */
+.helped { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }
+.helped li { display: grid; grid-template-columns: 1.2rem 1fr; gap: .7rem; }
+.helped li::before { content: "\2726"; color: var(--gold); font-size: .85rem; padding-top: .25rem; }
+
+/* next step */
+.next .sessions { list-style: none; padding: 0; margin: 0 0 1.4rem; display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.next .sessions li { background: rgba(251,247,241,.08); border: 1px solid rgba(230,199,122,.45); border-radius: 6px; padding: .9rem 1rem; font-family: var(--display); font-size: 1.3rem; line-height: 1.3; color: #FBF3E4; }
+@media (max-width: 600px) { .next .sessions { grid-template-columns: 1fr; } }
+.next p { color: var(--on-dark-soft); }
+.next .meta { color: var(--champagne); letter-spacing: .04em; font-size: .95rem; }
+.next .cta { text-align: center; margin-top: 1.4rem; }
+
+.reset-zone { text-align: center; padding-block: 2rem; color: var(--muted); font-size: .9rem; }
+.reset-zone .btn { font-size: .8rem; padding: 8px 14px; }
+.confirm { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 10px; align-items: center; margin-top: 10px; background: var(--surface); border: 1px solid var(--gold); border-radius: 6px; padding: 12px 16px; }
+footer { background: var(--midnight); color: #CFC3D9; text-align: center; font-size: .85rem; padding-block: 2rem calc(2rem + env(safe-area-inset-bottom, 0px)); }
+footer .divider { width: 14rem; margin: 0 auto 1rem; }
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--violet); color: var(--on-dark); border: 1px solid var(--gold); border-radius: 999px; padding: 10px 18px; font-size: .9rem; z-index: 40; max-width: calc(100% - 32px); text-align: center; box-shadow: 0 8px 30px rgba(28,20,36,.35); }
+
+/* print */
 @media print {
   @page { margin: 14mm; }
-  body { background: #fff !important; color: var(--ink); font-size: 11.5pt; }
+  body { background: #fff; font-size: 11.5pt; }
   .toolbar, .reset-zone, .no-print, .toast, body::before { display: none !important; }
-  .strip, .cover { break-inside: avoid; }
-  .hero { color: var(--violet); padding-block: 0 10px; }
-  .hero h1 { color: var(--violet); text-shadow: none; }
-  .hero h1 em, .hero .sub { color: var(--violet-2); }
+  .band, .band.sand { background: #fff !important; padding-block: 0; }
+  .band.purple { background: #fff !important; color: var(--ink); }
+  .band.purple h2, .hero h1, .hero h1 em { color: var(--royal) !important; }
+  .band.purple .eyebrow, .belongs label { color: var(--gold-ink); }
+  .hero .sub, .band.purple .head .tag { color: var(--muted); }
   .belongs input { color: var(--ink); }
-  .page { box-shadow: none; background: #fff; margin-block: 0 0; break-before: page; border-color: var(--gold); }
-  .panel, .decree, .writebox, .chip { break-inside: avoid; background: #fff; }
+  .day, #closing, #begin { break-before: page; }
+  .card, .decree, .writebox, .chip { break-inside: avoid; }
   textarea.write { display: none; }
   .print-copy { display: block; white-space: pre-wrap; font: 500 13pt/1.55 var(--display); color: var(--ink); border-bottom: 1px solid var(--rule); min-height: 3.2em; padding: 2px 4px 6px; text-align: left; }
-  footer { color: var(--muted); }
+  footer { background: #fff; color: var(--muted); }
 }
 </style>
 </head>
 <body>
 
-<!-- Small interface icons (buttons and checkmarks) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M11 3h2v10.2l3.6-3.6l1.4 1.4L12 17l-6-6l1.4-1.4l3.6 3.6zM4 19h16v2H4z"/></symbol>
@@ -313,176 +228,196 @@ footer .fdragon { width: 150px; height: auto; border-radius: 10px; opacity: .9; 
 
 <header class="toolbar">
   <div class="wrap">
-    <div class="brand"><span>Obsidian Dragon Sanctuary</span></div>
+    <div class="brand">Obsidian Dragon Sanctuary</div>
     <span class="status" id="status" role="status" aria-live="polite">Your words save as you write</span>
-    <button class="btn btn-gold" type="button" data-action="download"><svg class="icon"><use href="#i-download"/></svg><span class="long">Download my journal</span><span class="short">Download</span></button>
-    <button class="btn btn-ghost" type="button" data-action="print"><svg class="icon"><use href="#i-print"/></svg><span class="long">Print or PDF</span><span class="short">PDF</span></button>
+    <button class="btn gold" type="button" data-action="download"><svg class="icon"><use href="#i-download"/></svg><span class="long">Download my journal</span><span class="short">Download</span></button>
+    <button class="btn ghost-dark" type="button" data-action="print"><svg class="icon"><use href="#i-print"/></svg><span class="long">Print or PDF</span><span class="short">PDF</span></button>
   </div>
 </header>
 
-<main class="wrap">
+<main>
 
-  <section class="hero" aria-labelledby="title">
-    <img class="cover" src="images/cover.webp" width="802" height="1040" alt="The Obsidian Dragon Sanctuary workbook cover: a woman in violet meditating beside the Obsidian Dragon under a full moon">
-    <div class="eyebrow">Divine Expression · Your Journal</div>
-    <h1 id="title"><em>Your</em>Sanctuary Journal</h1>
-    <p class="sub">A 7-Day Journey of Spiritual Protection, Grounding &amp; Sacred Sovereignty</p>
-    <img class="divider" src="images/moon-divider.png" width="230" height="39" alt="">
-    <div class="belongs">
-      <div><label for="owner-name">This journal belongs to</label><input id="owner-name" data-field type="text" placeholder="Your name" autocomplete="off"></div>
-      <div><label for="owner-start">I began my journey on</label><input id="owner-start" data-field type="text" placeholder="The date you begin" autocomplete="off"></div>
-    </div>
-  </section>
-
-  <!-- How to save -->
-  <section class="page no-print" id="saving" aria-labelledby="saving-h">
-    <h2 id="saving-h">Keeping Your Words Safe</h2>
-    <p class="tag">before you begin</p>
-    <p class="save-intro">Everything you write here stays with you. Nothing is sent to me or to anyone else. Your words live only on the device you are writing on, so here are three simple ways to keep them.</p>
-    <div class="ways">
-      <div class="panel way">
-        <h3>1. It saves as you write</h3>
-        <p>Your journal remembers your words on this device, in this browser. Come back to the same link and your pages will be waiting for you.</p>
-        <p class="note">Your entries won't appear if you clear your browsing history, write in a private window, or open the link on a different phone, computer or browser. That's what the download is for.</p>
-      </div>
-      <div class="panel way">
-        <h3>2. Download your journal</h3>
-        <p>Tap <strong>Download my journal</strong> to receive one file with all your words inside. Open that file any time, on any device, and keep writing right where you left off.</p>
-        <ul>
-          <li><strong>iPhone or iPad:</strong> it goes to your Files app, in Downloads. Tap it to open.</li>
-          <li><strong>Android:</strong> look in your Downloads folder.</li>
-          <li><strong>Computer:</strong> look in Downloads and double-click the file.</li>
-        </ul>
-        <p class="note">Download a fresh copy whenever you've written something you want to keep. The newest file always holds everything.</p>
-        <button class="btn btn-gold" type="button" data-action="download"><svg class="icon"><use href="#i-download"/></svg>Download my journal</button>
-      </div>
-      <div class="panel way">
-        <h3>3. Print or save as a PDF</h3>
-        <p>Prefer paper, or want a keepsake? Tap <strong>Print or save as PDF</strong>.</p>
-        <ul>
-          <li><strong>Computer:</strong> choose <em>Save as PDF</em> as your printer, or print on paper.</li>
-          <li><strong>iPhone or iPad:</strong> tap Share, then Print. Tap the Share icon in the print screen, then <em>Save to Files</em>.</li>
-          <li><strong>Android:</strong> choose <em>Save as PDF</em> from the printer list.</li>
-        </ul>
-        <p class="note">A PDF is a snapshot to keep. To keep writing later, use your journal file or this page.</p>
-        <button class="btn btn-ghost" type="button" data-action="print" style="color:var(--violet);border-color:var(--gold)"><svg class="icon"><use href="#i-print"/></svg>Print or save as PDF</button>
+  <section class="band purple hero" aria-labelledby="title">
+    <div class="wrap">
+      <img class="emblem lg" src="images/cover.webp" width="658" height="720" alt="A stained-glass Obsidian Dragon above a glowing lotus, beneath a crescent moon">
+      <div class="eyebrow">Divine Expression · Your Journal</div>
+      <h1 id="title">The Obsidian Dragon <em>Sanctuary</em></h1>
+      <p class="sub">A 7-Day Journey of Spiritual Protection, Grounding &amp; Sacred Sovereignty</p>
+      <div class="belongs">
+        <div><label for="owner-name">This journal belongs to</label><input id="owner-name" data-field type="text" placeholder="Your name" autocomplete="off"></div>
+        <div><label for="owner-start">I began my journey on</label><input id="owner-start" data-field type="text" placeholder="The date you begin" autocomplete="off"></div>
       </div>
     </div>
   </section>
 
-  <!-- Welcome -->
-  <section class="page" id="welcome" aria-labelledby="welcome-h">
-    <h2 id="welcome-h">Welcome to the Sanctuary</h2>
-    <p class="tag">a sacred return to your center</p>
-    <div class="letter" style="max-width:44em;margin:0 auto">
-      <div class="portrait-wrap"><img src="images/portrait.webp" width="453" height="697" alt="Enid Rosa holding a crystal, framed in a moonlit arch"></div>
-      <p class="signoff" style="font-size:2rem;margin:0 0 8px">Beloved Soul,</p>
-      <p>There are moments when the world feels loud, when the expectations of others become heavy, and when your own inner voice grows quiet beneath everything you are carrying.</p>
-      <p>This sanctuary was created for those moments.</p>
-      <p>Within these pages, you are invited to step away from the noise and enter a sacred space of grounding, reflection, and remembrance.</p>
-      <p>The Obsidian Dragon represents the guardian of sacred darkness, the keeper of hidden wisdom, and the strength that awakens when you are willing to stand fully within your own truth.</p>
-      <p>Throughout this seven-day journey, you will work with the symbolism and energy of the Obsidian Dragon through visualization, sacred invocation, personal reflection, and simple rituals.</p>
-      <p>You are not here to become someone new.<br>You are here to remember the power that has always lived within you.</p>
-      <p class="quote">Your energy is sacred. Your boundaries are sacred.<br>Your sovereignty is yours to reclaim.</p>
-      <p>May this sanctuary become a place you return to whenever you need to reconnect with yourself.</p>
-      <p>With sacred blessings,</p>
-      <p class="signoff">Enid Rosa</p>
-      <div class="signoff-sub">Divine Expression</div>
-    </div>
-  </section>
-
-  <!-- Begin -->
-  <section class="page" id="begin" aria-labelledby="begin-h">
-    <h2 id="begin-h">Preparing Your Sacred Space</h2>
-    <p class="lead">This journal walks beside you for seven days of grounding, protection, and sacred sovereignty. Move through the practices at your own pace and allow the wisdom of the Obsidian Dragon to meet you where you are. Each day holds a short teaching, a simple practice, and reflection prompts. Plan 5 to 10 minutes a day, with extra time for the meditation.</p>
-    <div class="grid2">
-      <div class="panel">
-        <div class="banner plain">Create Your Sacred Space</div>
-        <ul class="checks">
-          <li><label><input type="checkbox" id="space-1" data-field><span>A quiet, comfortable place where you won't be interrupted</span></label></li>
-          <li><label><input type="checkbox" id="space-2" data-field><span>A journal and pen, or this page</span></label></li>
-          <li><label><input type="checkbox" id="space-3" data-field><span>A candle (optional)</span></label></li>
-          <li><label><input type="checkbox" id="space-4" data-field><span>A crystal such as obsidian, smoky quartz, or amethyst (optional)</span></label></li>
-          <li><label><input type="checkbox" id="space-5" data-field><span>A cup of water or herbal tea</span></label></li>
-          <li><label><input type="checkbox" id="space-6" data-field><span>Anything else that helps you feel grounded and connected</span></label></li>
-        </ul>
-        <img class="cauldron" src="images/cauldron.webp" width="315" height="382" alt="A golden lotus cauldron with rising smoke and violet roses">
-      </div>
-      <div class="writebox">
-        <img class="divider" src="images/moon-divider.png" width="230" height="39" alt="">
-        <h3>My Intention for This Journey</h3>
-        <p class="hint">What do you want to receive? Grounding, stronger boundaries, renewal, inner strength?</p>
-        <div class="field"><textarea class="write tall" id="journey-intention" data-field rows="5" aria-label="My intention for this journey"></textarea></div>
+  <section class="band no-print" id="saving" aria-labelledby="saving-h">
+    <div class="wrap">
+      <div class="head"><div class="eyebrow">Before you begin</div><h2 id="saving-h">Keeping Your Words Safe</h2></div>
+      <p class="lead">Everything you write here stays with you. Nothing is sent to me or to anyone else. Your words live only on the device you are writing on, so here are three simple ways to keep them.</p>
+      <div class="grid3">
+        <div class="card">
+          <h3>1. It saves as you write</h3>
+          <p>Your journal remembers your words on this device, in this browser. Come back to the same link and your pages will be waiting for you.</p>
+          <p class="note">Your entries won't appear if you clear your browsing history, write in a private window, or open the link on a different phone, computer or browser. That's what the download is for.</p>
+        </div>
+        <div class="card gold">
+          <h3>2. Download your journal</h3>
+          <p>Tap <strong>Download my journal</strong> to receive one file with all your words inside. Open that file any time, on any device, and keep writing where you left off.</p>
+          <ul class="plain">
+            <li><strong>iPhone or iPad:</strong> it goes to your Files app, in Downloads. Tap it to open.</li>
+            <li><strong>Android:</strong> look in your Downloads folder.</li>
+            <li><strong>Computer:</strong> look in Downloads and double-click the file.</li>
+          </ul>
+          <p class="note">Download a fresh copy whenever you've written something you want to keep. The newest file always holds everything.</p>
+          <button class="btn royal" type="button" data-action="download"><svg class="icon"><use href="#i-download"/></svg>Download my journal</button>
+        </div>
+        <div class="card">
+          <h3>3. Print or save as a PDF</h3>
+          <p>Prefer paper, or want a keepsake? Tap <strong>Print or PDF</strong>.</p>
+          <ul class="plain">
+            <li><strong>Computer:</strong> choose <em>Save as PDF</em> as your printer, or print on paper.</li>
+            <li><strong>iPhone or iPad:</strong> tap Share, then Print. Tap the Share icon in the print screen, then <em>Save to Files</em>.</li>
+            <li><strong>Android:</strong> choose <em>Save as PDF</em> from the printer list.</li>
+          </ul>
+          <p class="note">A PDF is a snapshot to keep. To keep writing later, use your journal file or this page.</p>
+          <button class="btn ghost" type="button" data-action="print"><svg class="icon"><use href="#i-print"/></svg>Print or PDF</button>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Map -->
-  <section class="page" id="journey" aria-labelledby="journey-h">
-    <h2 id="journey-h">The 7-Day Sanctuary Journey</h2>
-    <p class="tag">ground, shield, and remember your inner power</p>
-    <p class="lead">Tap a day to go to its page. Each one fills with gold as you complete its practice.</p>
-    <ol class="map" id="map"></ol>
+  <section class="band sand" id="welcome" aria-labelledby="welcome-h">
+    <div class="wrap">
+      <div class="head"><div class="eyebrow">A sacred return to your center</div><h2 id="welcome-h">Welcome to the Sanctuary</h2></div>
+      <div class="narrow letter">
+        <div class="portrait"><img src="images/enid-rosa-portrait.webp" width="600" height="900" alt="Enid Rosa holding a crystal lotus"></div>
+        <p class="salute">Beloved Soul,</p>
+        <p>There are moments when the world feels loud, when the expectations of others become heavy, and when your own inner voice grows quiet beneath everything you are carrying.</p>
+        <p>This sanctuary was created for those moments.</p>
+        <p>Within these pages, you are invited to step away from the noise and enter a sacred space of grounding, reflection, and remembrance.</p>
+        <p>The Obsidian Dragon represents the guardian of sacred darkness, the keeper of hidden wisdom, and the strength that awakens when you are willing to stand fully within your own truth.</p>
+        <p>Throughout this seven-day journey, you will work with the symbolism and energy of the Obsidian Dragon through visualization, sacred invocation, personal reflection, and simple rituals.</p>
+        <p>You are not here to become someone new.<br>You are here to remember the power that has always lived within you.</p>
+        <p class="quote">Your energy is sacred. Your boundaries are sacred.<br>Your sovereignty is yours to reclaim.</p>
+        <p>May this sanctuary become a place you return to whenever you need to reconnect with yourself.</p>
+        <p>With sacred blessings,</p>
+        <p class="sign">Enid Rosa</p>
+        <div class="sign-sub">Divine Expression</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="begin" aria-labelledby="begin-h">
+    <div class="wrap">
+      <div class="head">
+        <img class="emblem" src="images/preparing.webp" width="710" height="720" alt="A stained-glass chalice holding a golden flame, with a violet rose">
+        <div class="eyebrow">Before Day 1</div>
+        <h2 id="begin-h">Preparing Your Sacred Space</h2>
+      </div>
+      <p class="lead">Move through the practices at your own pace and allow the wisdom of the Obsidian Dragon to meet you where you are. Each day holds a short teaching, a simple practice, and reflection prompts. Plan 5 to 10 minutes a day, with a little more time for the meditations.</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>Create Your Sacred Space</h3>
+          <ul class="checks">
+            <li><label><input type="checkbox" id="space-1" data-field><span>A quiet, comfortable place where you won't be interrupted</span></label></li>
+            <li><label><input type="checkbox" id="space-2" data-field><span>A journal and pen, or this page</span></label></li>
+            <li><label><input type="checkbox" id="space-3" data-field><span>A candle (optional)</span></label></li>
+            <li><label><input type="checkbox" id="space-4" data-field><span>A crystal such as obsidian, smoky quartz, or amethyst (optional)</span></label></li>
+            <li><label><input type="checkbox" id="space-5" data-field><span>A cup of water or herbal tea</span></label></li>
+            <li><label><input type="checkbox" id="space-6" data-field><span>Anything else that helps you feel grounded and connected</span></label></li>
+          </ul>
+        </div>
+        <div class="writebox">
+          <h3>My Intention for This Journey</h3>
+          <img class="divider" src="images/dragon-divider.webp" width="1200" height="44" alt="">
+          <p class="hint">What do you want to receive? Grounding, stronger boundaries, renewal, inner strength?</p>
+          <div class="field"><textarea class="write tall" id="journey-intention" data-field rows="5" aria-label="My intention for this journey"></textarea></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band purple" id="journey" aria-labelledby="journey-h">
+    <div class="wrap">
+      <div class="head">
+        <img class="emblem" src="images/journey.webp" width="688" height="720" alt="A stained-glass cauldron with rising smoke, framed by violet roses">
+        <div class="eyebrow">Ground, shield, and remember your inner power</div>
+        <h2 id="journey-h">The 7-Day Sanctuary Journey</h2>
+        <p class="tag">Tap a day to go to its page. Each one fills with gold as you complete its practice.</p>
+      </div>
+      <ol class="map" id="map"></ol>
+    </div>
   </section>
 
   <div id="days"></div>
 
-  <!-- Closing -->
-  <section class="page" id="closing" aria-labelledby="closing-h">
-    <img class="window closing-top" src="images/art-closing.webp" width="326" height="398" alt="A golden cauldron flame beneath a moonlit arch">
-    <h2 id="closing-h">Closing Blessing</h2>
-    <p class="tag">a sacred completion for your 7-day journey</p>
-    <p class="lead">You have walked the path of the Obsidian Dragon, reclaiming your energy, grounding your light, releasing what is not yours, strengthening your protection, and returning to your inner authority.</p>
-    <div class="grid2">
-      <div class="panel">
-        <div class="banner plain">This Journey Has Helped You</div>
-        <ul class="helped">
-          <li><svg class="icon"><use href="#i-check"/></svg><span>Reconnect with your inner power.</span></li>
-          <li><svg class="icon"><use href="#i-check"/></svg><span>Strengthen your energetic boundaries.</span></li>
-          <li><svg class="icon"><use href="#i-check"/></svg><span>Clear and release old energetic threads.</span></li>
-          <li><svg class="icon"><use href="#i-check"/></svg><span>Create a sacred space within you.</span></li>
-          <li><svg class="icon"><use href="#i-check"/></svg><span>Realign with your truth and intention.</span></li>
-        </ul>
+  <section class="band" id="closing" aria-labelledby="closing-h">
+    <div class="wrap">
+      <div class="head"><div class="eyebrow">A sacred completion for your 7-day journey</div><h2 id="closing-h">Closing Blessing</h2></div>
+      <p class="lead">You have walked the path of the Obsidian Dragon, reclaiming your energy, grounding your light, releasing what is not yours, strengthening your protection, and returning to your inner authority.</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>This Journey Has Helped You</h3>
+          <ul class="helped">
+            <li>Reconnect with your inner power.</li>
+            <li>Strengthen your energetic boundaries.</li>
+            <li>Clear and release old energetic threads.</li>
+            <li>Create a sacred space within you.</li>
+            <li>Realign with your truth and intention.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Carry It Forward</h3>
+          <p>Your sanctuary is always within you. Return to these practices whenever you feel disconnected, overwhelmed, or in need of renewal. You can repeat this 7-day journey any time your spirit calls you back.</p>
+        </div>
       </div>
-      <div class="panel">
-        <div class="banner plain">Carry It Forward</div>
-        <p>Your sanctuary is always within you. Return to these practices whenever you feel disconnected, overwhelmed, or in need of renewal. You can repeat this 7-day journey any time your spirit calls you back.</p>
+      <div class="section decree narrow">
+        <h3>A Blessing for Your Path</h3>
+        <img class="divider" src="images/dragon-divider.webp" width="1200" height="44" alt="">
+        <p>May the wisdom of the Obsidian Dragon continue to guard and guide you. May you remain grounded, clear, and sovereign in your energy. May your boundaries be strong, your heart open, and your path aligned with your highest good. May you remember, always, that your power lives within you.</p>
+        <p class="sign" style="margin-top:1rem;font-size:1.6rem">With gratitude, Enid Rosa</p>
+      </div>
+      <div class="section card narrow">
+        <div class="field"><p class="q"><label for="closing-letter">A note to my future self, for the next time I return to the sanctuary</label></p>
+        <textarea class="write tall" id="closing-letter" data-field rows="5"></textarea></div>
       </div>
     </div>
-    <div class="section blessing-row">
-    <img src="images/roses-l.webp" width="272" height="141" alt="">
-    <div class="decree" style="border-radius:160px 160px 14px 14px">
-      <img class="divider" src="images/moon-divider.png" width="230" height="39" alt="">
-      <h3>A Blessing for Your Path</h3>
-      <p>May the wisdom of the Obsidian Dragon continue to guard and guide you. May you remain grounded, clear, and sovereign in your energy. May your boundaries be strong, your heart open, and your path aligned with your highest good. May you remember, always, that your power lives within you.</p>
-      <p class="signoff" style="margin-top:14px;font-style:normal">With gratitude, Enid Rosa</p>
-    </div>
-    <img src="images/roses-r.webp" width="260" height="141" alt="">
-    </div>
-    <div class="section field">
-      <p class="q"><label for="closing-letter">A note to my future self, for the next time I return to the sanctuary</label></p>
-      <textarea class="write tall" id="closing-letter" data-field rows="5"></textarea>
-    </div>
-    <img class="strip" src="images/mountains.webp" width="1242" height="208" alt="Violet mountains at sunrise over still water">
   </section>
 
-  <div class="reset-zone">
+  <section class="band purple next no-print" id="next" aria-labelledby="next-h">
+    <div class="wrap narrow">
+      <div class="head"><div class="eyebrow">When you feel called to go deeper</div><h2 id="next-h">Dragon Flame Activations</h2></div>
+      <p>This sanctuary is yours to return to on your own, any time. If something stirred in you this week and you would like to keep walking with the dragons together, Dragon Flame Activations are private sessions with me, drawn from my Dragon Flame Keepers training in Dragon Light codes, Dragon Flame healing, light body activation, and energetic and astral protection.</p>
+      <ul class="sessions">
+        <li>Meet Your Dragon Guide</li>
+        <li>Dragon Flame Healing</li>
+        <li>Dragon Shield: Energetic &amp; Astral Protection</li>
+        <li>Light Body Activation with Dragon Light Codes</li>
+      </ul>
+      <p class="meta">Private sessions · 60 minutes · $97</p>
+      <div class="cta"><a class="btn gold" href="https://www.divine-expression.com/1-1-booking/private-sessions/register" target="_blank" rel="noopener">Explore Dragon Flame Activations</a></div>
+    </div>
+  </section>
+
+  <div class="reset-zone wrap">
     <p style="margin:0 0 6px">Want to walk the journey again with blank pages? Download your journal first so you keep this one.</p>
-    <button class="btn btn-ghost" type="button" id="reset-open">Start a fresh journal</button>
+    <button class="btn ghost" type="button" id="reset-open">Start a fresh journal</button>
     <div id="reset-confirm" hidden>
       <div class="confirm">
         <span>This clears every entry on this device. Your downloaded files stay safe.</span>
-        <button class="btn btn-gold" type="button" id="reset-yes">Yes, clear my pages</button>
-        <button class="btn btn-ghost" type="button" id="reset-no">Keep my pages</button>
+        <button class="btn royal" type="button" id="reset-yes">Yes, clear my pages</button>
+        <button class="btn ghost" type="button" id="reset-no">Keep my pages</button>
       </div>
     </div>
   </div>
 </main>
 
-<footer class="wrap">
-  <img class="fdragon" src="images/flying-dragon.webp" width="225" height="150" alt="">
-  <div>The Obsidian Dragon Sanctuary · Divine Expression with Enid Rosa</div>
-  <div>This journal is for your personal use. Thank you for honoring the work.</div>
+<footer>
+  <div class="wrap">
+    <img class="divider" src="images/dragon-divider.webp" width="1200" height="44" alt="">
+    <div>The Obsidian Dragon Sanctuary · Divine Expression with Enid Rosa</div>
+    <div>This journal is for your personal use. Thank you for honoring the work.</div>
+  </div>
 </footer>
 
 <div class="toast" id="toast" hidden></div>
@@ -495,40 +430,51 @@ footer .fdragon { width: 150px; height: auto; border-radius: 10px; opacity: .9; 
   var STORE_KEY = 'obsidian-dragon-sanctuary-journal-v1';
   var PRISTINE = '<!doctype html>\n' + document.documentElement.outerHTML;
 
+  /* Day artwork: add a file name here when its image is in the images folder. */
+  var ART = {
+    1: { src: 'day-1.webp', alt: 'A stained-glass moon gate opening onto stepping stones across a violet lake' },
+    2: { src: 'day-2.webp', alt: 'A stained-glass woman meditating within a lotus of light' },
+    3: { src: 'day-3.webp', alt: 'A golden stained-glass mirror holding an opal flame, framed by violet roses' },
+    4: { src: 'day-4.webp', alt: 'A stained-glass woman in a violet cloak beneath the full moon, encircled by the Obsidian Dragon' },
+    5: { src: 'day-5.webp', alt: 'Stained-glass open hands releasing a ribbon of violet smoke among golden stars' },
+    6: { src: 'day-6.webp', alt: 'A golden key set with an obsidian heart, framed by violet roses in stained glass' },
+    7: { src: 'day-7.webp', alt: 'A stained-glass lotus of opal and teal cradling a golden flame' }
+  };
+
   var DAYS = [
-    { n: 1, art: 'A stone archway opening onto a full moon over violet mountains', title: 'Enter the Sanctuary', tag: 'Create Sacred Space and Ground',
+    { n: 1, title: 'Enter the Sanctuary', tag: 'Create Sacred Space and Ground',
       short: 'Create sacred space, set your intention, and open to the guidance of the Obsidian Dragon.',
       intro: 'Today you begin your journey by consciously stepping out of the noise and into a sacred space of stillness. This is your invitation to slow down, ground your energy, and set the intention for the next seven days.',
-      practice: ['Create a simple sacred space.', 'Take a few moments to ground and breathe.', 'Say the Opening Invocation (in your audio).', 'Set your intention for this journey.'],
+      practice: ['Create a simple sacred space.', 'Take a few moments to ground and breathe.', 'Speak an opening invocation, in your own words.', 'Set your intention for this journey.'],
       reflect: ['What is calling me to this sanctuary journey right now?', 'How do I want to feel by the end of these seven days?'],
       ritualTitle: 'Simple Grounding Ritual',
       ritual: ['Find a quiet space and sit comfortably.', 'Take three slow, deep breaths, releasing any tension.', 'Visualize roots of light extending from your body into the Earth.', 'Feel the support, stability, and strength of the Earth rise to meet you.', 'Rest in this grounded space for a few moments, then set a clear intention for your 7-day journey.'],
       box: { type: 'write', title: 'Today’s Intention' } },
-    { n: 2, art: 'A woman meditating beneath a moonlit arch', title: 'Return to Your Center', tag: 'Reclaim Stillness and Inner Balance',
+    { n: 2, title: 'Return to Your Center', tag: 'Reclaim Stillness and Inner Balance',
       short: 'Reconnect with your inner stillness and recognize when your energy feels scattered or depleted.',
       intro: 'Today you reconnect with your inner stillness. When your energy is centered, you feel clearer, more grounded, and better able to respond to life with calm and intention.',
-      practice: ['Do the Centering Meditation (audio or 5–10 minutes in silence).', 'Bring your awareness into your body through breath and grounding.', 'Notice where your energy feels scattered, heavy, or tense.', 'Use the grounding technique below.'],
+      practice: ['Sit in a Centering Meditation (5–10 minutes in silence).', 'Bring your awareness into your body through breath and grounding.', 'Notice where your energy feels scattered, heavy, or tense.', 'Use the grounding technique below.'],
       reflect: ['What does it feel like in my body when I am centered?', 'What helps me return to my center when life feels overwhelming?'],
       ritualTitle: 'Grounding Practice',
       ritual: ['Sit or stand comfortably with both feet on the floor.', 'Take a slow, deep breath in through your nose and exhale through your mouth.', 'Visualize roots of obsidian light extending from your feet into the Earth.', 'With each breath, release tension and feel yourself becoming more anchored.', 'Affirm: “I am grounded. I am centered. I am safe in my own energy.”'],
       box: { type: 'decree', title: 'Centering Affirmation', lines: ['I return to my center.', 'I release what is not mine to carry.', 'I am grounded, present,', 'and aligned with my truth.'] } },
-    { n: 3, art: 'A golden mirror holding a radiant lotus of light, framed by violet roses', title: 'Reclaim Your Sovereignty', tag: 'Strengthen Your Boundaries and Energy',
+    { n: 3, title: 'Reclaim Your Sovereignty', tag: 'Strengthen Your Boundaries and Energy',
       short: 'Identify where your energy is being overextended and strengthen your personal boundaries.',
       intro: 'Today you become more conscious of where your energy is being overextended. You reconnect with your personal power, set clear boundaries, and reaffirm your right to protect your peace, your time, and your energy.',
-      practice: ['Do the Boundary Activation Meditation (5–10 minutes).', 'Identify one area where your energy feels drained or compromised.', 'Set a clear, loving boundary (use the prompts below).', 'Speak the Sovereignty Decree aloud.'],
+      practice: ['Practice the Boundary Activation below (5–10 minutes).', 'Identify one area where your energy feels drained or compromised.', 'Set a clear, loving boundary (use the prompts below).', 'Speak the Sovereignty Decree aloud.'],
       reflect: ['Where in my life do I need stronger boundaries?', 'How can I honor my needs without feeling guilty?'],
       ritualTitle: 'Boundary Activation Practice',
       ritual: ['Find a quiet space and take three deep, centering breaths.', 'Visualize a circle of obsidian light surrounding you.', 'See this circle as a sacred boundary that allows in what supports you and keeps out what depletes you.', 'In your mind or aloud, state one clear boundary you are ready to honor.', 'Feel your energy grow stronger, clearer, and more contained within your sacred space.'],
       box: { type: 'decree', title: 'Sovereignty Decree', lines: ['I honor my energy as sacred.', 'I set clear and loving boundaries.', 'I release what is not in alignment.', 'I choose what nourishes my soul.', 'I stand in my truth, my power,', 'and my sacred sovereignty.'] } },
-    { n: 4, art: 'A woman in a violet cloak facing the moon', title: 'Awaken the Dragon Shield', tag: 'Activate Protection and Energetic Strength',
+    { n: 4, title: 'Awaken the Dragon Shield', tag: 'Activate Protection and Energetic Strength',
       short: 'Activate a protective energetic barrier and practice a guided visualization for daily support.',
       intro: 'Today you activate your personal Dragon Shield, a sacred energetic field that helps you stay grounded, protected, and aligned with your highest path.',
-      practice: ['Do the Dragon Shield Visualization (audio or 10–15 minutes in silence).', 'Call in the support of the Obsidian Dragon for energetic protection.', 'Notice how your energy feels after the activation.', 'Set an intention to maintain your shield throughout your day.'],
+      practice: ['Practice the Dragon Shield Visualization below (10–15 minutes in silence).', 'Call in the support of the Obsidian Dragon for energetic protection.', 'Notice how your energy feels after the activation.', 'Set an intention to maintain your shield throughout your day.'],
       reflect: ['When do I feel most energetically vulnerable or open?', 'What helps me feel safe, supported, and protected in my energy?'],
       ritualTitle: 'The Dragon Shield Practice',
       ritual: ['Sit comfortably and take three deep, centering breaths.', 'Visualize the Obsidian Dragon before you, radiant and powerful.', 'See a sphere of deep violet and golden light begin to form around you.', 'With each breath, allow the shield to expand until you feel fully protected.', 'Affirm: “I am protected. I am grounded. My energy is sacred and sovereign.”'],
       box: { type: 'write', title: 'My Protection Intention' } },
-    { n: 5, art: 'A woman with open arms before a swirling portal of light', title: 'Release What Isn’t Yours', tag: 'Let Go and Create Space for Your Truth',
+    { n: 5, title: 'Release What Isn’t Yours', tag: 'Let Go and Create Space for Your Truth',
       short: 'Let go of emotional burdens, expectations, and energies that are not aligned with your truth.',
       intro: 'Today you release old patterns, emotional burdens, and energies that are no longer aligned with your path. By clearing what isn’t yours to carry, you create space for greater clarity, peace, and personal power.',
       practice: ['Do the Release Ritual (see the steps below).', 'Write down what you are ready to release.', 'Use the Purification Breath to clear lingering energy.', 'Symbolically release (burn, bury, or tear up your release list).'],
@@ -537,15 +483,15 @@ footer .fdragon { width: 150px; height: auto; border-radius: 10px; opacity: .9; 
       ritualTitle: 'The Release Ritual',
       ritual: ['Find a quiet, sacred space and hold your release list.', 'Take three deep breaths and call in the support of the Obsidian Dragon.', 'Read your release list aloud (or in your heart) with intention.', 'Burn, bury, or tear the paper as a symbol of letting go.', 'Close by affirming: “I release what is not mine to carry. I am free, clear, and open to what is next.”'],
       box: { type: 'decree', title: 'Release Affirmation', lines: ['I release old patterns,', 'heavy emotions, and energies', 'that are not mine.', 'I create space for peace, clarity,', 'and aligned blessings.', 'I am free, and I move forward', 'in my truth.'] } },
-    { n: 6, art: 'The golden Obsidian Key among roses and starlight', title: 'The Obsidian Key', tag: 'Reconnect With Your Inner Authority',
+    { n: 6, title: 'The Obsidian Key', tag: 'Reconnect With Your Inner Authority',
       short: 'Reconnect with your inner authority, clarify your intentions, and open the next level of your personal power.',
       intro: 'Today you reclaim the power to choose, set clear intentions, and align with the path that is truly yours. The Obsidian Key opens the door to your inner authority, that steady, sovereign knowing within you.',
-      practice: ['Do the Obsidian Key Meditation (audio or 10–15 minutes in silence).', 'Reflect on where you are ready to claim your inner authority.', 'Set one clear, soul-aligned intention for the next phase of your journey.', 'Speak the Obsidian Key Affirmation aloud.'],
+      practice: ['Sit in the Obsidian Key Meditation (10–15 minutes in silence).', 'Reflect on where you are ready to claim your inner authority.', 'Set one clear, soul-aligned intention for the next phase of your journey.', 'Speak the Obsidian Key Affirmation aloud.'],
       reflect: ['Where in my life am I ready to take full ownership and make a clear choice?', 'What intention do I want to set now, and how will it support my highest path?'],
       ritualTitle: 'The Obsidian Key Ritual',
       ritual: ['Create a quiet, sacred space and hold the intention to connect with your inner authority.', 'Hold a black obsidian, key, or another sacred object in your hands.', 'Take three deep, grounding breaths and feel your power returning to you.', 'Speak your intention aloud with clarity and conviction.', 'Visualize a golden light opening a door before you, symbolizing the next aligned chapter of your journey.'],
       box: { type: 'decree', title: 'Obsidian Key Affirmation', lines: ['I trust my inner knowing.', 'I honor my choices.', 'I set intentions that align', 'with my highest path.', 'I am the authority of my life,', 'and I move forward with', 'clarity, courage, and purpose.'] } },
-    { n: 7, art: 'A crystal lotus flame rising beneath a moonlit arch', title: 'Seal Your Sanctuary', tag: 'Anchor Your Energy, Honor Your Journey & Carry the Practice Forward',
+    { n: 7, title: 'Seal Your Sanctuary', tag: 'Anchor Your Energy, Honor Your Journey & Carry the Practice Forward',
       short: 'Integrate your journey, anchor your practices, and create a repeatable ritual you can return to anytime.',
       intro: 'Today you complete the seven-day journey by sealing the work you’ve done, anchoring your energy, and creating a simple, ongoing practice to keep your connection, protection, and inner authority strong.',
       practice: ['Do the Sanctuary Seal Ritual (see below).', 'Reflect on your seven-day journey and what has shifted for you.', 'Create a simple, ongoing practice to maintain your energetic sanctuary.', 'Offer gratitude to yourself, your dragon guides, and the sacred space within you.'],
@@ -561,74 +507,63 @@ footer .fdragon { width: 150px; height: auto; border-radius: 10px; opacity: .9; 
     if (html != null) e.innerHTML = html;
     return e;
   }
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function icon(id) { return '<svg class="icon" aria-hidden="true"><use href="#' + id + '"/></svg>'; }
-  var DIVIDER = '<img class="divider" src="images/moon-divider.png" width="230" height="39" alt="">';
+  var DIVIDER = '<img class="divider" src="images/dragon-divider.webp" width="1200" height="44" alt="">';
 
-  /* ---------- build journey map and day pages ---------- */
   var map = document.getElementById('map');
   var daysHost = document.getElementById('days');
   DAYS.forEach(function (d) {
     var li = el('li');
     li.innerHTML = '<a class="chip" href="#day-' + d.n + '" id="chip-' + d.n + '">' +
       '<span class="num">Day<b>' + d.n + '</b></span>' +
-      '<span class="ic"><img src="images/art-' + d.n + '.webp" alt=""></span>' +
       '<span class="t"><strong>' + esc(d.title) + '</strong><span>' + esc(d.short) + '</span></span>' +
       '<span class="state" aria-hidden="true">' + icon('i-check') + '</span></a>';
     map.appendChild(li);
 
-    var p = 'd' + d.n;
-    var h = '';
-    h += '<div class="dayhead art"><img class="window" src="images/dragon.webp" width="321" height="387" alt="The Obsidian Dragon">' +
-         '<div class="mid"><span class="daybadge">Day ' + d.n + '</span>' +
-         '<h2 id="' + p + '-h" style="margin-top:10px">' + esc(d.title) + '</h2>' +
+    var p = 'd' + d.n, art = ART[d.n], h = '';
+    h += '<div class="wrap"><div class="dayhead">';
+    if (art) h += '<img class="emblem" src="images/' + art.src + '" alt="' + esc(art.alt) + '" data-tries="png,jpg,jpeg" onerror="var t=(this.dataset.tries||\'\').split(\',\').filter(Boolean);if(!t.length){this.remove();return;}this.dataset.tries=t.slice(1).join(\',\');this.src=this.src.replace(/\\.[a-z]+$/,\'.\'+t[0]);">';
+    h += '<span class="daychip">Day ' + d.n + '</span>' +
+         '<h2 id="' + p + '-h">' + esc(d.title) + '</h2>' +
          '<p class="tag">' + esc(d.tag) + '</p>' +
-         '<div class="day-meta"><label for="' + p + '-date">Date</label><input id="' + p + '-date" data-field type="text" placeholder="today’s date" autocomplete="off"></div></div>' +
-         '<img class="window" src="images/art-' + d.n + '.webp" alt="' + esc(d.art) + '"></div>';
+         '<div class="day-meta"><label for="' + p + '-date">Date</label><input id="' + p + '-date" data-field type="text" placeholder="today’s date" autocomplete="off"></div></div>';
     h += '<p class="lead">' + esc(d.intro) + '</p>';
-    h += '<div class="grid2"><div class="panel"><div class="banner plain">Today’s Practice</div><ul class="checks">';
+    h += '<div class="grid2"><div class="card"><h3>Today’s Practice</h3><ul class="checks">';
     d.practice.forEach(function (t, i) {
       h += '<li><label><input type="checkbox" id="' + p + '-p' + (i + 1) + '" data-field data-day="' + d.n + '"><span>' + esc(t) + '</span></label></li>';
     });
-    h += '</ul></div><div class="panel"><div class="banner plain">Reflection</div>';
+    h += '</ul></div><div class="card"><h3>Reflection</h3>';
     d.reflect.forEach(function (q, i) {
       var id = p + '-r' + (i + 1);
       h += '<div class="field"><p class="q"><label for="' + id + '">' + esc(q) + '</label></p><textarea class="write" id="' + id + '" data-field rows="3"></textarea></div>';
     });
     h += '</div></div>';
     if (d.extra) {
-      h += '<div class="section writebox" style="border-radius:14px"><h3>' + esc(d.extra.title) + '</h3>' + DIVIDER +
+      h += '<div class="section writebox" style="border-radius:6px"><h3>' + esc(d.extra.title) + '</h3>' + DIVIDER +
            '<p class="hint">' + esc(d.extra.hint) + '</p><textarea class="write tall" id="' + p + '-release" data-field rows="5" aria-label="' + esc(d.extra.title) + '"></textarea></div>';
     }
-    h += '<div class="section grid2"><div><div class="banner plain">' + esc(d.ritualTitle) + '</div><ol class="steps">';
+    h += '<div class="section grid2"><div class="card"><h3>' + esc(d.ritualTitle) + '</h3><ol class="steps">';
     d.ritual.forEach(function (t) { h += '<li><span>' + esc(t) + '</span></li>'; });
     h += '</ol></div>';
     if (d.box.type === 'decree') {
-      h += '<div class="decree"><h3>' + esc(d.box.title) + '</h3>' + DIVIDER + '<p>' +
-           d.box.lines.map(esc).join('<br>') + '</p></div>';
+      h += '<div class="decree"><h3>' + esc(d.box.title) + '</h3>' + DIVIDER + '<p>' + d.box.lines.map(esc).join('<br>') + '</p></div>';
     } else {
       h += '<div class="writebox"><h3>' + esc(d.box.title) + '</h3>' + DIVIDER +
-           (d.box.hint ? '<p class="hint" style="font-family:var(--display);font-style:italic;font-size:1.15rem;color:var(--violet)">' + esc(d.box.hint) + '</p>' : '') +
+           (d.box.hint ? '<p class="q" style="text-align:center">' + esc(d.box.hint) + '</p>' : '') +
            '<textarea class="write tall" id="' + p + '-box" data-field rows="5" aria-label="' + esc(d.box.title) + '"></textarea></div>';
     }
     h += '</div>';
-    h += '<div class="section field"><p class="q"><label for="' + p + '-notes">Notes and insights from today</label></p><textarea class="write" id="' + p + '-notes" data-field rows="3"></textarea></div>';
-    h += '<div class="done-note">' + DIVIDER + 'Day ' + d.n + ' complete. Rest in what you’ve reclaimed today.</div>';
+    h += '<div class="section card"><div class="field"><p class="q"><label for="' + p + '-notes">Notes and insights from today</label></p><textarea class="write" id="' + p + '-notes" data-field rows="3"></textarea></div></div>';
+    h += '<div class="done-note">' + DIVIDER + 'Day ' + d.n + ' complete. Rest in what you’ve reclaimed today.</div></div>';
 
-    h += '<img class="strip" src="images/' + (d.n % 2 ? 'strip' : 'mountains') + '.webp" alt="">';
-    var sec = el('section', { 'class': 'page day', id: 'day-' + d.n, 'aria-labelledby': p + '-h' }, h);
+    var sec = el('section', { 'class': 'band day' + (d.n % 2 ? ' sand' : ''), id: 'day-' + d.n, 'aria-labelledby': p + '-h' }, h);
     daysHost.appendChild(sec);
   });
 
-  /* ---------- fields ---------- */
   var fields = Array.prototype.slice.call(document.querySelectorAll('[data-field]'));
   var areas = fields.filter(function (f) { return f.tagName === 'TEXTAREA'; });
-
-  areas.forEach(function (t) {
-    var pc = el('div', { 'class': 'print-copy', 'aria-hidden': 'true' });
-    t.parentNode.insertBefore(pc, t.nextSibling);
-  });
-
+  areas.forEach(function (t) { t.parentNode.insertBefore(el('div', { 'class': 'print-copy', 'aria-hidden': 'true' }), t.nextSibling); });
   function grow(t) { t.style.height = 'auto'; t.style.height = (t.scrollHeight + 4) + 'px'; }
 
   function collect() {
@@ -648,30 +583,18 @@ footer .fdragon { width: 150px; height: auto; border-radius: 10px; opacity: .9; 
     areas.forEach(grow);
     progress();
   }
-
-  function readLocal() {
-    try { var raw = localStorage.getItem(STORE_KEY); return raw ? JSON.parse(raw) : null; } catch (e) { return null; }
-  }
-  function readEmbedded() {
-    try { var d = JSON.parse(document.getElementById('journal-data').textContent || '{}'); return d && d._savedAt ? d : null; } catch (e) { return null; }
-  }
+  function readLocal() { try { var raw = localStorage.getItem(STORE_KEY); return raw ? JSON.parse(raw) : null; } catch (e) { return null; } }
+  function readEmbedded() { try { var d = JSON.parse(document.getElementById('journal-data').textContent || '{}'); return d && d._savedAt ? d : null; } catch (e) { return null; } }
 
   var statusEl = document.getElementById('status');
   function setStatus(msg, warn) { statusEl.textContent = msg; statusEl.classList.toggle('warn', !!warn); }
   function timeNow() { return new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); }
-
   var timer = null;
   function save() {
-    var data = collect();
-    try {
-      localStorage.setItem(STORE_KEY, JSON.stringify(data));
-      setStatus('Saved on this device · ' + timeNow());
-    } catch (e) {
-      setStatus('This browser isn’t saving. Download your journal to keep your words.', true);
-    }
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(collect())); setStatus('Saved on this device · ' + timeNow()); }
+    catch (e) { setStatus('This browser isn’t saving. Download your journal to keep your words.', true); }
   }
   function queueSave() { clearTimeout(timer); setStatus('Saving…'); timer = setTimeout(save, 500); }
-
   fields.forEach(function (f) {
     f.addEventListener('input', function () { if (f.tagName === 'TEXTAREA') grow(f); queueSave(); });
     f.addEventListener('change', function () { progress(); queueSave(); });
@@ -683,18 +606,15 @@ footer .fdragon { width: 150px; height: auto; border-radius: 10px; opacity: .9; 
       var boxes = document.querySelectorAll('input[data-day="' + d.n + '"]');
       var done = 0; boxes.forEach(function (b) { if (b.checked) done++; });
       var chip = document.getElementById('chip-' + d.n);
-      var sec = document.getElementById('day-' + d.n);
       chip.classList.toggle('done', done === boxes.length);
       chip.classList.toggle('partial', done > 0 && done < boxes.length);
       chip.style.setProperty('--pct', Math.round(done / boxes.length * 100) + '%');
       chip.setAttribute('aria-label', 'Day ' + d.n + ', ' + d.title + ': ' + done + ' of ' + boxes.length + ' practices done');
-      sec.classList.toggle('complete', done === boxes.length);
+      document.getElementById('day-' + d.n).classList.toggle('complete', done === boxes.length);
     });
   }
 
-  /* ---------- load: use whichever copy is newest ---------- */
-  var local = readLocal(), embedded = readEmbedded();
-  var start = local;
+  var local = readLocal(), embedded = readEmbedded(), start = local;
   if (embedded && (!local || (embedded._savedAt || 0) > (local._savedAt || 0))) start = embedded;
   if (start) {
     apply(start);
@@ -703,55 +623,42 @@ footer .fdragon { width: 150px; height: auto; border-radius: 10px; opacity: .9; 
   } else { progress(); }
   requestAnimationFrame(function () { areas.forEach(grow); });
 
-  /* ---------- toast ---------- */
   var toastEl = document.getElementById('toast'), toastTimer = null;
   function toast(msg) { toastEl.textContent = msg; toastEl.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(function () { toastEl.hidden = true; }, 5000); }
 
-  /* ---------- download ---------- */
   function download() {
-    var data = collect();
-    var json = JSON.stringify(data).replace(/</g, '\\u003c');
+    var json = JSON.stringify(collect()).replace(/</g, '\\u003c');
     var re = /(<script id="journal-data" type="application\/json">)[\s\S]*?(<\/script>)/;
     var html = PRISTINE.replace(re, function (m, a, b) { return a + json + b; });
     if (/^https?:$/.test(location.protocol)) {
       var base = new URL('images/', location.href).href;
-      html = html.replace(/src="images\//g, 'src="' + base);
+      html = html.replace(/src="images\//g, 'src="' + base).replace(/'images\/'/g, "'" + base + "'").replace(/src="' \+ 'images\//g, 'src="' + base);
     }
     var d = new Date();
-    var stamp = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-    var name = 'My-Obsidian-Dragon-Sanctuary-Journal-' + stamp + '.html';
+    var name = 'My-Obsidian-Dragon-Sanctuary-Journal-' + d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0') + '.html';
     try {
-      var blob = new Blob([html], { type: 'text/html' });
-      var url = URL.createObjectURL(blob);
+      var url = URL.createObjectURL(new Blob([html], { type: 'text/html' }));
       var a = el('a', { href: url, download: name });
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
       save();
       toast('Your journal is downloading as ' + name + '. Look in your Downloads.');
-    } catch (e) {
-      toast('The download didn’t start. Try Print or save as PDF instead.');
-    }
+    } catch (e) { toast('The download didn’t start. Try Print or PDF instead.'); }
   }
 
-  /* ---------- print ---------- */
-  function fillPrint() {
-    areas.forEach(function (t) { t.nextSibling.textContent = t.value; });
-  }
+  function fillPrint() { areas.forEach(function (t) { t.nextSibling.textContent = t.value; }); }
   window.addEventListener('beforeprint', fillPrint);
   function doPrint() { fillPrint(); try { window.print(); } catch (e) { toast('Use your browser’s Share or Print menu to save a PDF.'); } }
-
   document.querySelectorAll('[data-action]').forEach(function (b) {
     b.addEventListener('click', function () { b.getAttribute('data-action') === 'download' ? download() : doPrint(); });
   });
 
-  /* ---------- fresh start ---------- */
   var rc = document.getElementById('reset-confirm');
   document.getElementById('reset-open').addEventListener('click', function () { rc.hidden = false; });
   document.getElementById('reset-no').addEventListener('click', function () { rc.hidden = true; });
   document.getElementById('reset-yes').addEventListener('click', function () {
     try { localStorage.removeItem(STORE_KEY); } catch (e) {}
     apply({});
-    document.getElementById('journal-data').textContent = '{}';
     rc.hidden = true;
     setStatus('Fresh pages are ready for you.');
     window.scrollTo(0, 0);
